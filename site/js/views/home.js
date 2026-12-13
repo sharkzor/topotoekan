@@ -25,7 +25,7 @@ export async function home({ root, reg }) {
     h('section', { class: 'welcome' },
       h('div', {},
         h('div', { class: 'eyebrow' }, 'Topografie oefenen'),
-        h('h1', {}, 'Hoi! Ik ben ', h('span', {}, 'Toekan'), '.'),
+        h('h1', {}, 'Hoi! Ik ben ', h('span', {}, 'Timo'), ' de Toekan.'),
         h('p', { class: 'welcome-text' }, 'Ik help je met je topotoets. We kijken naar de kaart, oefenen de namen en maken samen een proeftoets. Zin om te beginnen?'),
         h('div', { class: 'welcome-actions' },
           h('a', { class: 'btn', href: `#/module/${reg[0]?.id || ''}` }, 'Start met oefenen'),
@@ -36,7 +36,7 @@ export async function home({ root, reg }) {
         h('span', { class: 'scene-spark', style: { left: '8%', top: '30%' } }, '✦'),
         h('span', { class: 'scene-spark', style: { right: '6%', bottom: '25%' } }, '✦'),
         h('div', { class: 'bubble' }, pick(cheers)),
-        h('img', { src: 'img/toekan-zwaai.svg', alt: 'Toekan zwaait naar je' }))),
+        h('img', { src: 'img/toekan-zwaai.svg', alt: 'Timo de Toekan zwaait naar je' }))),
     h('h2', {}, 'Kies een toets'),
     h('div', { class: 'module-grid' }, cards));
 }

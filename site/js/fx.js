@@ -46,7 +46,7 @@ export function sfx(kind) {
   } catch { /* geluid is optioneel */ }
 }
 
-export const praise = ['Super!', 'Goed gedaan!', 'Yes, dat klopt!', 'Prachtig!', 'Top hoor!', 'Lekker bezig!', 'Dat wist je!', 'Toekan is trots!'];
+export const praise = ['Super!', 'Goed gedaan!', 'Yes, dat klopt!', 'Prachtig!', 'Top hoor!', 'Lekker bezig!', 'Dat wist je!', 'Timo is trots!'];
 export const oops = ['Bijna! Probeer het nog eens.', 'Niet erg, dat leer je nog.', 'Oeps! Kijk nog eens goed.', 'Geen zorgen, oefening baart kunst.', 'Dat onthoud je de volgende keer!'];
 export const cheers = ['Kijk goed, onthoud slim!', 'Jij kunt dit!', 'Eén stap tegelijk.', 'Fouten maken mag, zo leer je!', 'Zullen we samen oefenen?', 'Wat ga je vandaag leren?'];
 export { pick };

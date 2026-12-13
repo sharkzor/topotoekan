@@ -373,3 +373,14 @@ dialog::backdrop { background: #1f293770; }
   .map-box { width: 8.5cm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .q-block { break-inside: avoid; }
 }
+
+/* Bronnenboek-dialoog: past altijd in het scherm, sluitknop blijft zichtbaar */
+.book-dialog { width: min(94vw, 620px); max-height: 94vh; margin: auto; padding: 1rem 1.2rem; border: 0; border-radius: 22px; overflow: hidden; box-shadow: 0 20px 60px rgb(0 0 0 / .35); }
+.book-dialog[open] { display: flex; flex-direction: column; gap: .6rem; }
+.book-dialog::backdrop { background: rgb(15 40 40 / .55); }
+.book-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.book-head h2 { margin: 0; font-size: 1.15rem; }
+.book-head p { margin: .1rem 0 0; font-size: .85rem; }
+.book-head .btn { flex: none; min-height: 40px; padding: .4rem .9rem; }
+.book-map { flex: 1; min-height: 0; display: flex; justify-content: center; }
+.book-map .map-box { width: min(100%, calc((94vh - 120px) * var(--ar, 0.75))); max-width: 100%; margin: 0; }

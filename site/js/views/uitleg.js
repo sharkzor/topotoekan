@@ -2,7 +2,7 @@ import { h } from '../util.js';
 
 export function uitleg({ root }) {
   root.append(
-    h('div', { class: 'page-head' }, h('div', {}, h('div', { class: 'eyebrow' }, 'Hulp van Toekan'), h('h1', {}, 'Uitleg'))),
+    h('div', { class: 'page-head' }, h('div', {}, h('div', { class: 'eyebrow' }, 'Hulp van Timo'), h('h1', {}, 'Uitleg'))),
     h('div', { class: 'grid2' },
       h('div', { class: 'card' }, h('h2', {}, 'Zo werkt het'),
         h('ol', { class: 'tips' },

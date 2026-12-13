@@ -75,9 +75,13 @@ export function proeftoets(ctx) {
   const resultEl = h('span', { class: 'res' });
   const gradeBox = h('div', { class: 'q-block full no-print', hidden: true });
   const checkBtn = h('button', { class: 'btn', type: 'button', onclick: check }, 'Nakijken');
-  const books = h('dialog', {}, h('h2', {}, 'Bronnenboek: de kaart met namen'), h('p', { class: 'muted' }, 'Alleen gebruiken bij vraag 3 en 5.'));
-  const bookMapHolder = h('div', { style: { width: 'min(80vw, 420px)' } });
-  books.append(bookMapHolder, h('div', { class: 'row' }, h('button', { class: 'btn', type: 'button', onclick: () => books.close() }, 'Sluiten')));
+  const closeBooks = () => books.close();
+  const books = h('dialog', { class: 'book-dialog' },
+    h('div', { class: 'book-head' },
+      h('div', {}, h('h2', {}, 'Bronnenboek: de kaart met namen'), h('p', { class: 'muted' }, 'Alleen gebruiken bij vraag 3 en 5.')),
+      h('button', { class: 'btn', type: 'button', onclick: closeBooks, 'aria-label': 'Sluiten' }, 'Sluiten ✕')));
+  const bookMapHolder = h('div', { class: 'book-map' });
+  books.append(bookMapHolder);
   let bookMap = null;
   const openBooks = () => {
     if (!bookMap) {
@@ -169,7 +173,7 @@ export function proeftoets(ctx) {
       h('img', { src: `img/${good ? 'toekan-feest' : 'toekan-denk'}.svg`, alt: '', width: 130, height: 130 }),
       h('div', { class: 'grade', role: 'status' }, fmtGrade(g)),
       h('p', {}, `${Math.round(score * 10) / 10} van ${max} punten.`),
-      h('p', { class: 'muted' }, g >= 9 ? 'Fantastisch! Toekan danst van blijdschap.' : good ? 'Mooi gedaan! Bijna alles goed.' : g >= 5.5 ? 'Voldoende! Kijk de rode antwoorden nog even na.' : 'Nog even oefenen en het lukt! Kijk wat er rood is.'));
+      h('p', { class: 'muted' }, g >= 9 ? 'Fantastisch! Timo danst van blijdschap.' : good ? 'Mooi gedaan! Bijna alles goed.' : g >= 5.5 ? 'Voldoende! Kijk de rode antwoorden nog even na.' : 'Nog even oefenen en het lukt! Kijk wat er rood is.'));
     checkBtn.disabled = true;
     gradeBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }

@@ -1,6 +1,6 @@
 # Topo Toekan 🦜
 
-Een Nederlandstalige oefen-app voor topografie, voor kinderen in groep 6/7. Toekan helpt met kaarten, flitskaarten, typoefeningen en een proeftoets die lijkt op de echte toets. De eerste module is **Topo Noord-Europa** (toets januari 2027).
+Een Nederlandstalige oefen-app voor topografie, voor kinderen in groep 6/7. Timo de Toekan helpt met kaarten, flitskaarten, typoefeningen en een proeftoets die lijkt op de echte toets. De eerste module is **Topo Noord-Europa** (toets januari 2027).
 
 Alles draait in de browser: een statische site zonder accounts. Voortgang blijft in `localStorage` van deze browser. Er wordt niets verstuurd.
 
