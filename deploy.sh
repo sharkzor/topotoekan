@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 # Beheer Topo Toekan op de server.
 # Gebruik: ./deploy.sh [up|down|restart|logs|status|update] [--pull]
+
+# Gestart met 'sh deploy.sh' (dash op Ubuntu)? Start dan opnieuw met bash.
+if [ -z "${BASH_VERSION:-}" ]; then
+  exec bash "$0" "$@"
+fi
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
