@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Kompasroos met N, O, Z en W">
+<title>Kompasroos met N, O, Z en W</title>
+<defs>
+<linearGradient id="kompas-ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+</defs>
+<circle cx="60" cy="60" r="57" fill="url(#kompas-ring)"/><circle cx="60" cy="60" r="43" fill="#fffbf2"/>
+<circle cx="60" cy="60" r="38" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<path d="M60 60 L52 52 L60 22Z" fill="#f97316"/><path d="M60 60 L68 52 L60 22Z" fill="#ea580c"/>
+<path d="M60 60 L52 68 L60 98Z" fill="#1f2937"/><path d="M60 60 L68 68 L60 98Z" fill="#374151"/>
+<path d="M60 60 L68 52 L98 60Z" fill="#16a34a"/><path d="M60 60 L68 68 L98 60Z" fill="#22c55e"/>
+<path d="M60 60 L52 52 L22 60Z" fill="#22c55e"/><path d="M60 60 L52 68 L22 60Z" fill="#16a34a"/>
+<circle cx="60" cy="60" r="5" fill="#facc15"/><circle cx="60" cy="60" r="2" fill="#fff" opacity=".8"/>
+<g font-family="Nunito,Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="14" text-anchor="middle" fill="#fff"><text x="60" y="15.5">N</text><text x="109" y="65">O</text><text x="60" y="110">Z</text><text x="11" y="65">W</text></g>
+</svg>

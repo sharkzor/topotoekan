@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Topo Toekan icoon">
+<title>Topo Toekan icoon</title>
+<defs>
+<linearGradient id="favicon-beak" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fde047"/><stop offset=".45" stop-color="#fbbf24"/><stop offset=".78" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+<linearGradient id="favicon-beakl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset=".7" stop-color="#ea580c"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+<linearGradient id="favicon-bib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>
+<linearGradient id="favicon-tail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+</defs>
+<rect width="64" height="64" rx="14" fill="#0f766e"/><rect width="64" height="32" rx="14" fill="#14b8a6" opacity=".35"/>
+<circle cx="22" cy="37" r="18" fill="#232136"/>
+<path d="M28 48 Q34 56 43 51 L41 44Z" fill="#fff7d6"/>
+<circle cx="23" cy="32" r="8.5" fill="#38bdf8"/><ellipse cx="24" cy="32" rx="5" ry="5.6" fill="#1a1830"/><circle cx="26" cy="29.6" r="2.2" fill="#fff"/>
+<path d="M31 26 C46 12 64 22 61 45 C50 40 40 41 31 40Z" fill="url(#favicon-beak)"/>
+<path d="M31 38 C42 40 52 40 61 43 C58 50 42 50 31 44Z" fill="url(#favicon-beakl)"/>
+</svg>

@@ -1,0 +1,14 @@
+# Optioneel: laat Topo Toekan meedoen aan een bestaand extern Docker-netwerk waar je reverse proxy
+# (bijv. Nginx Proxy Manager) al op zit. deploy.sh laadt dit bestand automatisch als
+# TOPOTOEKAN_PROXY_NETWORK in .env staat. In de proxy verwijs je dan naar: http://topotoekan:8080
+services:
+  topotoekan:
+    networks:
+      proxy:
+        aliases:
+          - topotoekan
+
+networks:
+  proxy:
+    name: ${TOPOTOEKAN_PROXY_NETWORK:?zet TOPOTOEKAN_PROXY_NETWORK in .env}
+    external: true

@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Node / tools
+node_modules/
+tools/.cache/
+
+# Omgeving
+.env
+
+# Tests
+test-results/
+playwright-report/
+
+# Editors
+.vscode/
+.idea/
+
+*.log

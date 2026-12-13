@@ -1,0 +1,17 @@
+services:
+  topotoekan:
+    build: .
+    image: topotoekan:latest
+    container_name: topotoekan
+    restart: unless-stopped
+    ports:
+      - "${TOPOTOEKAN_BIND:-0.0.0.0}:${TOPOTOEKAN_PORT:-8251}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+      - /var/run
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

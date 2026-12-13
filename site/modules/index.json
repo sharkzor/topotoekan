@@ -1,0 +1,11 @@
+{
+  "modules": [
+    {
+      "id": "noord-europa-2027",
+      "title": "Topo Noord-Europa",
+      "subtitle": "Toets januari 2027",
+      "testDate": "januari 2027",
+      "folder": "noord-europa-2027"
+    }
+  ]
+}

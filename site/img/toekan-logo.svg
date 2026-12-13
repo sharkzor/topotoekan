@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Topo Toekan logo: toekankop">
+<title>Topo Toekan logo: toekankop</title>
+<defs>
+<linearGradient id="toekan-logo-beak" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fde047"/><stop offset=".45" stop-color="#fbbf24"/><stop offset=".78" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+<linearGradient id="toekan-logo-beakl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f59e0b"/><stop offset=".7" stop-color="#ea580c"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+<linearGradient id="toekan-logo-bib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf5"/><stop offset="1" stop-color="#fef3c7"/></linearGradient>
+<linearGradient id="toekan-logo-tail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+</defs>
+<circle cx="23" cy="37" r="20" fill="#232136"/>
+<path d="M31 52 Q37 58 45 52 L42 45Z" fill="#fff7d6"/>
+<circle cx="24" cy="33" r="8.5" fill="#38bdf8"/><ellipse cx="25" cy="33" rx="5" ry="5.6" fill="#1a1830"/><circle cx="27" cy="30.6" r="2.1" fill="#fff"/>
+<ellipse cx="19" cy="49" rx="4.5" ry="2.8" fill="#fb7185" opacity=".6"/>
+<path d="M33 25 C48 10 64 21 62 43 C50 38 42 38 33 38Z" fill="url(#toekan-logo-beak)"/>
+<path d="M36 26.5 C48 15 59 21 59 36" fill="none" stroke="#14b8a6" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M33 36 C44 38 54 38 62 42 C59 53 44 53 33 46Z" fill="url(#toekan-logo-beakl)"/>
+</svg>
